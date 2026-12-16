@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Saydali Pro | صيدلي برو</title>
+<meta name="claude:search" content="A bilingual Arabic and English services landing page for Saydali Pro, a pharmacist who builds simple systems for small pharmacies. It lists common pharmacy problems, services such as stock and expiry control and staff KPIs, a free 30 minute pharmacy check, and a contact section. Deep teal and white bands with a coral accent and an illustrated pharmacy shelf and tablet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1414);--ink:light-dark(#10201f,#e6eeed);--mut:light-dark(#4a5c5a,#a7b7b5);--deep:light-dark(#0b3b3c,#072829);--soft:light-dark(#fff2e8,#16201f);--line:light-dark(#d8e2e0,#25332f);--acc:#e8481f;--acc2:#ff7a52}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 "IBM Plex Sans Arabic",system-ui,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+html[lang=ar] .en,html[lang=en] .ar{display:none!important}
+.band{padding-block:clamp(36px,6vw,84px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1180px;margin-inline:auto}
+h1,h2,h3{line-height:1.15;margin:0;font-weight:700}
+h1{font-size:clamp(34px,5.2vw,54px)}
+h2{font-size:clamp(28px,3.8vw,42px);margin-bottom:12px}
+h3{font-size:19px;margin-bottom:6px}
+p{margin:0}
+a{color:inherit}
+img,svg{max-width:100%}
+button,.btn{font:inherit;font-weight:700;min-height:46px;padding:10px 20px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+button:focus-visible,a:focus-visible{outline:3px solid var(--acc2);outline-offset:3px}
+
+/* hero */
+.hero{background:var(--deep);color:#fff;padding-top:18px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:clamp(28px,5vw,60px)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;text-decoration:none}
+.mark{width:38px;height:38px;border-radius:11px;background:var(--acc);display:grid;place-items:center;flex:none}
+.top nav{display:flex;gap:4px 18px;flex-wrap:wrap;font-size:15px}
+.top nav a{text-decoration:none;opacity:.85;padding:8px 0}
+.top nav a:hover{opacity:1;text-decoration:underline}
+#lang{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55);min-height:44px;padding:6px 16px;font-size:15px}
+#lang:hover{background:rgba(255,255,255,.1)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{margin-bottom:18px}
+.tag{font-size:clamp(18px,2vw,22px);font-weight:500;color:#ffd9cb;margin-bottom:16px}
+.lead{color:rgba(255,255,255,.86);max-width:34em;margin-bottom:28px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.pri{background:var(--acc);color:#fff}
+.pri:hover{background:#d13d17}
+.ghost{background:rgba(255,255,255,.1);color:#fff}
+.ghost:hover{background:rgba(255,255,255,.18)}
+.free{margin-top:18px;font-size:14.5px;color:rgba(255,255,255,.75)}
+.art{width:100%;height:auto;display:block}
+@media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr)}.art{max-width:520px;margin-inline:auto}.top nav{display:none}}
+
+/* problems */
+.soft{background:var(--soft)}
+.sub{color:var(--mut);max-width:44em;margin-bottom:34px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 36px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}}
+.prob{border-top:2px solid var(--ink);padding-top:14px;font-size:17.5px;font-weight:500}
+.prob small{display:block;font-weight:400;font-size:15px;color:var(--mut);margin-top:4px}
+
+/* services */
+.svc{padding:22px 0 0;border-top:1px solid var(--line)}
+.svc .ic{width:44px;height:44px;margin-bottom:12px;color:var(--acc)}
+.svc p{color:var(--mut)}
+.svc .eg{margin-top:10px;font-size:14.5px;color:var(--ink)}
+.svc .eg b{color:var(--acc)}
+
+/* steps */
+.dark{background:var(--deep);color:#fff}
+.dark .sub{color:rgba(255,255,255,.78)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;position:relative;margin-top:8px}
+.step{position:relative;padding-top:34px}
+.step::before{content:"";position:absolute;top:9px;inset-inline:0;height:3px;background:rgba(255,255,255,.25)}
+.step::after{content:"";position:absolute;top:0;inset-inline-start:0;width:21px;height:21px;border-radius:50%;background:var(--deep);border:3px solid #fff}
+.step.go::after{background:var(--acc);border-color:var(--acc)}
+.step h3{font-size:21px}
+.step .price{display:inline-block;margin-bottom:10px;font-size:14px;font-weight:700;padding:3px 12px;border-radius:999px;background:rgba(255,255,255,.12)}
+.step.go .price{background:var(--acc)}
+.step p{color:rgba(255,255,255,.82)}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr);gap:0}.step{padding-top:0;padding-inline-start:40px;padding-bottom:28px}.step::before{top:0;bottom:0;height:auto;width:3px;inset-inline-start:9px;inset-inline-end:auto}.step::after{top:2px}.step:last-child::before{display:none}}
+
+/* why */
+.why{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);align-items:start}
+@media(max-width:860px){.why{grid-template-columns:minmax(0,1fr)}}
+.big{font-size:clamp(24px,3vw,34px);line-height:1.3;font-weight:700}
+.big em{font-style:normal;color:var(--acc)}
+.career{margin-top:26px;display:grid;gap:0}
+.career div{display:flex;gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.career b{flex:none;width:7.6em;color:var(--mut);font-weight:500}
+.pts{display:grid;gap:22px}
+.pts h3{font-size:18px}
+.pts p{color:var(--mut)}
+.built{margin-top:28px}
+.built h3{font-size:16px;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1.5px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14.5px}
+
+/* contact */
+.cta{background:var(--acc);color:#fff}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:32px;align-items:center}
+@media(max-width:820px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+.cta p{color:rgba(255,255,255,.92);max-width:36em}
+.box{background:#fff;color:#10201f;border-radius:18px;padding:22px}
+.box .lbl{font-size:14px;color:#4a5c5a}
+.box .num{font-size:22px;font-weight:700;margin:2px 0 14px}
+.ph{border:2px dashed #e8481f;border-radius:10px;padding:6px 12px;display:inline-block;color:#b8340f}
+.box .wa{background:#10201f;color:#fff;width:100%}
+.box small{display:block;margin-top:10px;font-size:13px;color:#4a5c5a}
+footer{background:var(--deep);color:rgba(255,255,255,.75);font-size:14px}
+footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+
+<header class="hero band">
+ <div class="in">
+  <div class="top">
+   <a class="logo" href="#top" id="top">
+    <span class="mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 22 22"><rect x="8" y="2" width="6" height="18" rx="2" fill="#fff"/><rect x="2" y="8" width="18" height="6" rx="2" fill="#fff"/></svg></span>
+    <span>Saydali Pro <span style="opacity:.6">|</span> صيدلي برو</span>
+   </a>
+   <nav aria-label="Sections">
+    <a href="#problems"><span class="ar">المشاكل</span><span class="en">Problems</span></a>
+    <a href="#services"><span class="ar">الخدمات</span><span class="en">Services</span></a>
+    <a href="#how"><span class="ar">كيف نبدأ</span><span class="en">How it works</span></a>
+    <a href="#why"><span class="ar">ليش أنا</span><span class="en">Why me</span></a>
+   </nav>
+   <button id="lang" type="button" aria-label="Switch language">English</button>
+  </div>
+
+  <div class="hgrid">
+   <div>
+    <h1><span class="ar">صيدليتك تشتغل صح، بأنظمة يفهمها صيدلي</span><span class="en">Your pharmacy, running right, on systems built by a pharmacist</span></h1>
+    <p class="tag"><span class="ar">من صيدلي لصيدلي: أنظمة بسيطة تخلي صيدليتك تشتغل صح</span><span class="en">From one pharmacist to another: simple systems that keep your pharmacy running right</span></p>
+    <p class="lead"><span class="ar">أنا صيدلي مرخّص بخبرة أكثر من 12 سنة في تشغيل الصيدليات. ما أبيعك برنامج جاهز، أبدأ من المشكلة اللي تاكل وقتك أو فلوسك، وأحوّلها لنظام بسيط يشتغل عليه فريقك كل يوم.</span><span class="en">I'm a licensed pharmacist with more than 12 years running pharmacies. I don't sell you ready-made software. I start from the problem that costs you time or money, and turn it into a simple system your team uses every day.</span></p>
+    <div class="ctas">
+     <a class="btn pri" href="#contact"><span class="ar">احجز فحص صيدليتك المجاني</span><span class="en">Book your free pharmacy check</span></a>
+     <a class="btn ghost" href="#services"><span class="ar">شوف الخدمات</span><span class="en">See the services</span></a>
+    </div>
+    <p class="free"><span class="ar">30 دقيقة، بدون أي التزام. بعدها عرض بسعر ثابت لو حبيت نكمل.</span><span class="en">30 minutes, no commitment. Then a fixed-price offer if you want to go ahead.</span></p>
+   </div>
+
+   <svg class="art" viewBox="0 0 520 430" role="img" aria-label="A pharmacy shelf with a tablet showing stock and expiry alerts">
+    <defs>
+     <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#11504f"/><stop offset="1" stop-color="#0d4544"/></linearGradient>
+     <linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef3f2"/></linearGradient>
+    </defs>
+    <rect x="10" y="10" width="500" height="330" rx="22" fill="url(#wall)"/>
+    <g id="shelves"></g>
+    <ellipse cx="300" cy="404" rx="190" ry="14" fill="#06292a" opacity=".7"/>
+    <g transform="rotate(-4 300 300)">
+     <rect x="128" y="182" width="344" height="226" rx="22" fill="#0e1a1a"/>
+     <rect x="140" y="194" width="320" height="202" rx="12" fill="url(#scr)"/>
+     <rect x="140" y="194" width="320" height="38" rx="12" fill="#e8481f"/>
+     <rect x="140" y="218" width="320" height="14" fill="#e8481f"/>
+     <text class="ar" x="444" y="219" fill="#fff" font-size="15" font-weight="700" direction="rtl">تنبيهات اليوم</text>
+     <text class="en" x="156" y="219" fill="#fff" font-size="15" font-weight="700">Today's alerts</text>
+     <g id="rows"></g>
+    </g>
+   </svg>
+  </div>
+ </div>
+</header>
+
+<section class="band soft" id="problems">
+ <div class="in">
+  <h2><span class="ar">مشاكل تعرفها كويس، لأنك تعيشها كل يوم</span><span class="en">Problems you know well, because you live them every day</span></h2>
+  <p class="sub"><span class="ar">الصيدليات الصغيرة ما ينقصها شغل، ينقصها نظام. هذي أكثر الأشياء اللي تضيّع وقت المالك وفلوسه.</span><span class="en">Small pharmacies don't lack hard work, they lack systems. These are the things that cost owners the most time and money.</span></p>
+  <div class="grid">
+   <div class="prob"><span class="ar">أصناف تنتهي صلاحيتها على الرف قبل ما أحد ينتبه</span><span class="en">Items expire on the shelf before anyone notices</span><small class="ar">وتكتشفها وقت الجرد، بعد ما راحت خسارة.</small><small class="en">You find them at stock count, after the loss is done.</small></div>
+   <div class="prob"><span class="ar">نقص في صنف وتكدّس في صنف ثاني</span><span class="en">One item short, another piling up</span><small class="ar">الطلبيات تمشي بالإحساس، مو بأرقام البيع.</small><small class="en">Orders go by feel, not by sales numbers.</small></div>
+   <div class="prob"><span class="ar">التحويل بين الفروع على الواتساب والورق</span><span class="en">Branch transfers run on WhatsApp and paper</span><small class="ar">ما تعرف وش انتقل، ولا ليش، ولا وين وصل.</small><small class="en">Nobody knows what moved, why, or where it ended up.</small></div>
+   <div class="prob"><span class="ar">تقارير نظام البيع موجودة، بس ما تقول لك وش تسوي</span><span class="en">Your POS has reports, but they don't tell you what to do</span><small class="ar">أرقام كثيرة، وقرار واحد ما تقدر تطلع فيه.</small><small class="en">Lots of numbers, and no clear decision from them.</small></div>
+   <div class="prob"><span class="ar">ما تعرف مين من الصيادلة يبيع ومين يحتاج دعم</span><span class="en">You can't tell who sells well and who needs support</span><small class="ar">والحوافز تصير بالتقدير بدل الأرقام.</small><small class="en">So incentives end up as guesswork.</small></div>
+   <div class="prob"><span class="ar">كل شي في راسك، ولو غبت يوم تتلخبط الصيدلية</span><span class="en">Everything lives in your head, so one day off and things slip</span><small class="ar">ما فيه روتين مكتوب يمشي عليه الفريق.</small><small class="en">There's no written routine for the team to follow.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="services">
+ <div class="in">
+  <h2><span class="ar">وش أقدر أسوي لصيدليتك</span><span class="en">What I can do for your pharmacy</span></h2>
+  <p class="sub"><span class="ar">كل خدمة تبدأ من مشكلة حقيقية عندك، وتنتهي بأداة بسيطة يستخدمها فريقك بدون تدريب طويل.</span><span class="en">Each service starts from a real problem in your pharmacy and ends with a simple tool your team can use without long training.</span></p>
+  <div class="grid" id="svcs"></div>
+ </div>
+</section>
+
+<section class="band dark" id="how">
+ <div class="in">
+  <h2><span class="ar">كيف نبدأ</span><span class="en">How it works</span></h2>
+  <p class="sub"><span class="ar">بدون عقود طويلة ولا ساعات مفتوحة. تعرف من البداية وش بنسوي وكم يكلف.</span><span class="en">No long contracts and no open-ended hours. You know from the start what we'll do and what it costs.</span></p>
+  <div class="steps">
+   <div class="step go">
+    <span class="price"><span class="ar">مجاني</span><span class="en">Free</span></span>
+    <h3><span class="ar">فحص صيدليتك، 30 دقيقة</span><span class="en">Pharmacy check, 30 minutes</span></h3>
+    <p><span class="ar">نتكلم عن صيدليتك وطريقة شغلها، ونحدد أكبر مشكلة تاخذ وقتك أو فلوسك.</span><span class="en">We talk through how your pharmacy runs and pin down the one problem costing you the most time or money.</span></p>
+   </div>
+   <div class="step">
+    <span class="price"><span class="ar">سعر ثابت</span><span class="en">Fixed price</span></span>
+    <h3><span class="ar">عرض واضح للحل</span><span class="en">A clear offer for the fix</span></h3>
+    <p><span class="ar">أرسل لك وش بنبني، ومتى يخلص، وكم يكلف. سعر واحد، بدون مفاجآت.</span><span class="en">I send you what we'll build, when it'll be ready and what it costs. One price, no surprises.</span></p>
+   </div>
+   <div class="step">
+    <span class="price"><span class="ar">تسليم</span><span class="en">Handover</span></span>
+    <h3><span class="ar">الحل يشتغل عندك</span><span class="en">The fix, working in your pharmacy</span></h3>
+    <p><span class="ar">أسلّم الأداة وأعلّم فريقك عليها، لين تصير جزء من شغلهم اليومي.</span><span class="en">I hand over the tool and walk your team through it until it's part of their daily work.</span></p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="why">
+ <div class="in why">
+  <div>
+   <p class="big"><span class="ar">صيدلي قبل ما أكون مبرمج. <em>أعرف الصيدلية من الداخل</em>، وبعدين أبني لها.</span><span class="en">A pharmacist before a developer. <em>I know the pharmacy from the inside</em>, then I build for it.</span></p>
+   <div class="career">
+    <div><b><span class="ar">التصنيع</span><span class="en">Manufacturing</span></b><span><span class="ar">بداية المسيرة في مصانع الأدوية</span><span class="en">Started out in pharmaceutical manufacturing</span></span></div>
+    <div><b><span class="ar">السلاسل</span><span class="en">Chains</span></b><span><span class="ar">من صيدلي إلى مدير منطقة في سلسلة صيدليات</span><span class="en">From pharmacist to area manager in a pharmacy chain</span></span></div>
+    <div><b><span class="ar">الفروع</span><span class="en">Branches</span></b><span><span class="ar">صيدلي متنقل بين فروع كثيرة في منطقة كاملة</span><span class="en">Regional floater across many branches</span></span></div>
+    <div><b><span class="ar">التشغيل</span><span class="en">Operations</span></b><span><span class="ar">مشرف تشغيل صيدليات اليوم</span><span class="en">Pharmacy operations supervisor today</span></span></div>
+   </div>
+  </div>
+  <div>
+   <div class="pts">
+    <div><h3><span class="ar">أفهم لغة الصيدلية</span><span class="en">I speak pharmacy</span></h3><p><span class="ar">الصلاحيات، النواقص، الشفتات، المندوبين، ضغط آخر الشهر. ما تحتاج تشرح لي كيف يمشي يومك.</span><span class="en">Expiry, shortages, shifts, medical reps, month-end pressure. You don't have to explain how your day works.</span></p></div>
+    <div><h3><span class="ar">أبني بنفسي</span><span class="en">I build it myself</span></h3><p><span class="ar">ما في وسيط بينك وبين اللي يبني. اللي يسمع مشكلتك هو نفسه اللي يحلها.</span><span class="en">No middleman. The person who hears your problem is the one who builds the fix.</span></p></div>
+    <div><h3><span class="ar">حلول على قدّك</span><span class="en">Sized for you</span></h3><p><span class="ar">نبدأ بالمشكلة الأكبر، بدون أنظمة ضخمة ولا اشتراكات ما تحتاجها.</span><span class="en">We start with the biggest problem, without heavy systems or subscriptions you don't need.</span></p></div>
+   </div>
+   <div class="built">
+    <h3><span class="ar">أنظمة بنيتها واشتغلت عليها فعلياً</span><span class="en">Systems I've built and run for real</span></h3>
+    <div class="chips" id="chips"></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band cta" id="contact">
+ <div class="in cgrid">
+  <div>
+   <h2><span class="ar">ابدأ بفحص مجاني لصيدليتك</span><span class="en">Start with a free check of your pharmacy</span></h2>
+   <p><span class="ar">ارسل لي على الواتساب اسم صيدليتك وعدد الفروع، ونحدد وقت يناسبك للمكالمة. 30 دقيقة تكفي نعرف وين المشكلة الأكبر.</span><span class="en">Send me your pharmacy's name and number of branches on WhatsApp, and we'll pick a time for the call. 30 minutes is enough to find the biggest problem.</span></p>
+  </div>
+  <div class="box">
+   <div class="lbl"><span class="ar">واتساب</span><span class="en">WhatsApp</span></div>
+   <div class="num"><bdi dir="ltr">+966 58 121 7666</bdi></div>
+   <a class="btn wa ar" href="https://wa.me/966581217666?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%81%D8%AD%D8%B5%20%D8%A7%D9%84%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D9%86%D9%8A%20%D9%85%D9%86%20%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%20%D8%A8%D8%B1%D9%88" rel="noopener">راسلني على الواتساب</a>
+   <a class="btn wa en" href="https://wa.me/966581217666?text=Hi%2C%20I%20would%20like%20to%20book%20the%20free%20pharmacy%20check%20from%20Saydali%20Pro" rel="noopener">Message me on WhatsApp</a>
+   <small><span class="ar">الرسالة تنكتب لك جاهزة، بس اضغط إرسال.</span><span class="en">Your message is pre-written, just press send.</span></small>
+  </div>
+ </div>
+</section>
+
+<footer class="band" style="padding-block:22px">
+ <div class="in">
+  <span>Saydali Pro | صيدلي برو</span>
+  <span><span class="ar">من صيدلي لصيدلي</span><span class="en">From one pharmacist to another</span></span>
+ </div>
+</footer>
+
+<script>
+{
+const root=document.documentElement,btn=document.getElementById('lang');
+const icons={
+ box:'<rect x="8" y="14" width="28" height="22" rx="3" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M8 21h28M18 14v7" stroke="currentColor" stroke-width="2.5" fill="none"/><circle cx="34" cy="12" r="6" fill="currentColor"/>',
+ swap:'<path d="M8 15h24l-6-6M36 29H12l6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>',
+ chart:'<path d="M8 36V8M8 36h28" stroke="currentColor" stroke-width="2.5" fill="none"/><rect x="13" y="22" width="5" height="11" fill="currentColor"/><rect x="21" y="15" width="5" height="18" fill="currentColor"/><rect x="29" y="10" width="5" height="23" fill="currentColor"/>',
+ rcpt:'<path d="M12 6h20v32l-4-3-3 3-3-3-3 3-3-3-4 3z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M17 15h10M17 21h10M17 27h6" stroke="currentColor" stroke-width="2.5"/>',
+ tool:'<rect x="7" y="9" width="30" height="24" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M7 16h30" stroke="currentColor" stroke-width="2.5"/><circle cx="12" cy="12.5" r="1.4" fill="currentColor"/><path d="M14 24l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>',
+ list:'<path d="M17 12h19M17 22h19M17 32h19" stroke="currentColor" stroke-width="2.5"/><path d="M7 12l2 2 4-4M7 22l2 2 4-4M7 32l2 2 4-4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>'
+};
+const svcs=[
+ ['box','ضبط المخزون والصلاحيات','Stock and expiry control','تنبيهات للأصناف القريبة من الانتهاء، وحدود إعادة الطلب، وكشف الأصناف الراكدة قبل ما تصير خسارة.','Alerts for near-expiry items, reorder levels, and slow movers flagged before they become a loss.','مثال:','Example:','قائمة أسبوعية بالأصناف اللي تنتهي خلال 90 يوم، مع اقتراح وش تسوي فيها.','A weekly list of items expiring within 90 days, with what to do about each.'],
+ ['swap','التحويل بين الفروع','Branch transfers','أداة تقترح وش ينتقل من فرع لفرع حسب البيع والمخزون، وتسجّل كل تحويل.','A tool that suggests what to move between branches based on sales and stock, and logs every transfer.','مثال:','Example:','بدل ما صنف يتكدس في فرع وينقص في فرع ثاني، يطلع لك اقتراح تحويل جاهز.','Instead of one branch overstocked and another short, you get a ready transfer suggestion.'],
+ ['chart','مؤشرات المبيعات والموظفين','Sales and staff KPIs','لوحة بسيطة لكل فرع ولكل صيدلي، يومية وشهرية، تعرف منها مين يحقق الهدف ومين يحتاج دعم.','A simple dashboard per branch and per pharmacist, daily and monthly, showing who hits target and who needs support.','مثال:','Example:','تشوف مبيعات اليوم، ومتوسط الفاتورة، وتقدّم كل صيدلي نحو هدفه في شاشة وحدة.','Today\'s sales, average basket, and each pharmacist\'s progress to target on one screen.'],
+ ['rcpt','تقارير نظام نقاط البيع','POS reports','أحوّل اللي يطلع من نظام البيع عندك لتقارير واضحة تطلع منها بقرار.','I turn what your POS exports into clear reports you can actually decide from.','مثال:','Example:','أكثر الأصناف ربحاً، وأوقات الذروة، والأصناف اللي تحتاج عرض.','Your most profitable items, peak hours, and items that need a promotion.'],
+ ['tool','أدوات مخصصة بسيطة','Simple custom tools','تطبيق صغير على مقاس مشكلتك بالضبط، يشتغل من الجوال أو الكمبيوتر.','A small app built for exactly the problem you have, on phone or computer.','مثال:','Example:','جدول الشفتات، طلبات الموظفين، أو تنظيف كتالوج الأصناف وتوحيد أسمائها.','Shift schedules, staff requests, or cleaning up your product catalog and matching names.'],
+ ['list','تجهيز التشغيل','Operations setup','روتين يومي مكتوب، وأدوار واضحة، وإجراءات فتح وإغلاق يمشي عليها الفريق حتى لو كنت غايب.','Written daily routines, clear roles, and opening and closing steps the team follows even when you\'re away.','مثال:','Example:','قائمة مهام يومية لكل شفت، تشوف منها وش انعمل ووش باقي.','A daily checklist per shift, so you can see what is done and what is left.']
+];
+document.getElementById('svcs').innerHTML=svcs.map(s=>`<div class="svc"><svg class="ic" viewBox="0 0 44 44" aria-hidden="true">${icons[s[0]]}</svg><h3><span class="ar">${s[1]}</span><span class="en">${s[2]}</span></h3><p><span class="ar">${s[3]}</span><span class="en">${s[4]}</span></p><p class="eg"><b class="ar">${s[5]}</b><b class="en">${s[6]}</b> <span class="ar">${s[7]}</span><span class="en">${s[8]}</span></p></div>`).join('');
+
+const chips=[['مؤشرات أداء مربوطة بالشغل الفعلي لكل شخص','KPIs tied to each person\'s actual work'],['طلبات مشتريات تلقائية','Automatic purchase orders'],['توزيع المخزون بين الفروع','Stock redistribution between branches'],['إدارة فريق التسويق والحملات','Marketing team and campaign management'],['إدارة الواتساب ومنصات التواصل من صفحة وحدة','WhatsApp and social media from one page'],['تخصيص لوحات نظام البيع','POS dashboard customizations'],['تنسيق بيانات الصيدليات ومطابقة الأصناف','Pharmacy data cleanup and product matching'],['أدوات الموظفين والموارد البشرية','Staff and HR tools'],['دليل مواقع الفروع','Branch locator'],['وغيرها كثير','And much more']];
+document.getElementById('chips').innerHTML=chips.map(c=>`<span><span class="ar">${c[0]}</span><span class="en">${c[1]}</span></span>`).join('');
+
+/* shelf boxes */
+const cols=['#ff7a52','#ffffff','#f6c445','#7fd1c7','#e8481f','#cfe7e3','#ffb199'];
+let sh='';
+[[40,'#0a3433'],[130,'#0a3433'],[220,'#0a3433']].forEach(([y],r)=>{
+ let x=34;
+ for(let i=0;x<486;i++){
+  const w=24+((i*7+r*5)%4)*9,h=44+((i*5+r*3)%3)*12,c=cols[(i+r*2)%cols.length];
+  if(x+w>486)break;
+  sh+=`<rect x="${x}" y="${y+78-h}" width="${w}" height="${h}" rx="3" fill="${c}"/><rect x="${x}" y="${y+78-h}" width="${w}" height="5" rx="2" fill="#fff" opacity=".35"/><rect x="${x+5}" y="${y+78-h*0.55}" width="${w-10}" height="7" rx="2" fill="#0b3b3c" opacity=".25"/>`;
+  x+=w+6;
+ }
+ sh+=`<rect x="26" y="${y+78}" width="468" height="9" rx="3" fill="#073031"/><rect x="26" y="${y+87}" width="468" height="5" fill="#052526"/>`;
+});
+document.getElementById('shelves').innerHTML=sh;
+
+const rows=[['Amoxicillin 500','ينتهي خلال 30 يوم','Expires in 30 days','#e8481f'],['Vitamin D3 1000','ناقص في الفرع','Short in branch','#d79a00'],['Omeprazole 20','حوّل لفرع 2','Move to branch 2','#0b7a73'],['Paracetamol 500','المخزون تمام','Stock OK','#7b8e8c']];
+document.getElementById('rows').innerHTML=rows.map((r,i)=>{const y=262+i*34;return `<rect x="156" y="${y-19}" width="288" height="28" rx="7" fill="${i?'#f3f6f5':'#fff0ea'}"/><text x="166" y="${y}" font-size="13" font-weight="700" fill="#10201f" direction="ltr">${r[0]}</text><rect x="318" y="${y-14}" width="118" height="19" rx="9.5" fill="${r[3]}"/><text class="ar" x="377" y="${y}" font-size="11.5" font-weight="700" fill="#fff" text-anchor="middle">${r[1]}</text><text class="en" x="377" y="${y}" font-size="11.5" font-weight="700" fill="#fff" text-anchor="middle">${r[2]}</text>`}).join('');
+
+function set(l){
+ root.lang=l;root.dir=l==='ar'?'rtl':'ltr';
+ btn.textContent=l==='ar'?'English':'عربي';
+ btn.setAttribute('aria-label',l==='ar'?'Switch to English':'التبديل إلى العربية');
+ try{localStorage.setItem('sp-lang',l)}catch(e){}
+}
+let start='ar';
+try{start=localStorage.getItem('sp-lang')||'ar'}catch(e){}
+if(location.hash==='#en')start='en';
+if(location.hash==='#ar')start='ar';
+set(start);
+btn.addEventListener('click',()=>set(root.lang==='ar'?'en':'ar'));
+}
+</script>
+</body>
+</html>
